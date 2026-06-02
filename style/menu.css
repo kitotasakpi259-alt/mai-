@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(242, 242, 242);
+   font-family: Arial, Helvetica, sans-serif;
+}
+/* container */
+.container{
+    background-color: rgb(36, 0, 41);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width:100%;
+    box-shadow: 0px 0px 10px 0px black;
+}
+/* menu */
+.menu{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 10px;
+}
+.menu a{
+    text-decoration: none;
+    foun-size: 18px;
+}
+.menu li a:hover{
+    background-color: rgb(21, 228, 183);
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    color: white;
+}
+.menu a i{
+    margin-right: 5px;
+    foun-size: 15px;
+    color: aliceblue;
+}
+.logo img{
+    width: 90px;
+    height: 90px;
+    border-radius: 20px;
+    padding: 10px;
+    margin-left: 5px;
+}
+/* banner  */
+.banner img{
+    margin-top: 10px;
+    width: 100%;
+}
+/* product */
+.product{
+    display: flex;
+}
+.product img {
+    width: 210px;
+    background-color: white;
+    height: 210px;
+    padding: 2px;
+    box-shadow: 0px 0px 5px 0px black;
+    margin: 15px;
+}
+
